@@ -317,6 +317,3 @@ Initial implementation is single-region (for example, `eu-west-1`). The design i
 - **Failover**:
   - Health checks on regional endpoints; Route 53 shifts traffic if a region becomes unhealthy.
 
-This is enough to show how the system can evolve from single-region to multi-region without redesigning core components.
-
-
